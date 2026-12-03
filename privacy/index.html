@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>온즈데이 개인정보 처리방침</title>
+<style>
+:root{--bg:#F4F4F1;--card:#FFFFFF;--fg:#1C1B1A;--sub:#6E6A72;--point:#E86A10;color-scheme:light dark;
+--font:-apple-system,BlinkMacSystemFont,"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#1A1A19;--card:#262624;--fg:#F2F1EE;--sub:#A9A6AE;--point:#F8B62D}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.7;padding:32px 16px 56px;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.app{color:var(--point);font-weight:700;font-size:14px;letter-spacing:.02em}
+h1{font-size:26px;font-weight:700;margin:0;line-height:1.35}
+.date{color:var(--sub);font-size:14px;margin:0}
+.lead,section{background:var(--card);border-radius:20px;padding:18px 20px;margin:0}
+h2{font-size:17px;font-weight:700;margin:0 0 6px}
+section p{margin:0 0 6px}section p:last-child{margin:0}
+ul,ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+b{font-weight:700}a{color:var(--point)}
+footer{color:var(--sub);font-size:13px;text-align:center;padding-top:8px}
+</style>
+</head>
+<body>
+<main>
+<div class="app">온즈데이 ONZDAY</div>
+<h1>개인정보 처리방침</h1>
+<p class="date">시행일 2026년 12월 3일</p><p class="lead">GBUD(이하 '개발자')는 안드로이드 앱 온즈데이(이하 '앱')를 만들고 배포합니다. 앱은 회원가입이 없고, 개발자가 운영하는 서버도 없습니다. 이용자가 앱에 남긴 기록은 개발자에게 전송되지 않습니다.</p><section><h2>1. 수집하는 개인정보</h2><p>앱은 이용자의 개인정보를 수집하거나 개발자에게 보내지 않습니다. 이용자가 앱에 남긴 기록, 사진, 링크, 설정은 이용자의 휴대폰 안에만 암호화되어 저장됩니다. 광고, 이용 통계 수집, 위치 추적 기능은 없습니다.</p><p>다만 정식판을 구매하는 경우, 결제는 Google Play가 처리하며 개발자는 Google Play 판매자 화면에서 주문 번호, 결제 일시, 금액, 국가 등 주문 처리에 필요한 정보만 볼 수 있습니다(6항 참고).</p></section><section><h2>2. 휴대폰 안에서 처리하는 정보와 쓰는 권한</h2><ul><li><b>마이크</b>: 이용자가 기록 또는 질문 버튼을 눌렀을 때만 말을 듣고 글자로 바꿉니다. 음성 원본은 저장하지 않고 글자만 남깁니다.</li><li><b>사진</b>: 이용자가 폰 카메라 앱으로 찍거나 공유한 사진만 앱 안에 암호화해 저장합니다. 사진 속 글자는 휴대폰 안에서 읽습니다. 앱은 카메라 권한을 쓰지 않습니다.</li><li><b>캘린더</b>: 이용자가 '다른 캘린더에서 가져오기'를 고른 경우에만 휴대폰 캘린더의 일정을 읽어 앱 안에 복사합니다.</li><li><b>연락처 추가 화면</b>: 명함 기록에서 이용자가 연락처 추가 버튼을 누르면, 휴대폰의 '연락처 추가' 화면을 이름·전화 등이 채워진 상태로 엽니다. 저장은 이용자가 그 화면에서 직접 합니다. 앱은 연락처를 읽지 않으며 연락처 권한을 쓰지 않습니다.</li><li><b>링크</b>: 이용자가 공유한 주소만 저장합니다. 앱은 링크의 내용을 인터넷에서 가져오지 않으며, 링크를 열면 이용자의 브라우저에서 열립니다.</li><li><b>알림, 정확한 시각 알림, 재부팅 후 실행</b>: 일정 알림을 정해진 시각에 보여 주고, 휴대폰을 다시 켠 뒤 알림을 다시 맞추는 데 씁니다.</li><li><b>다른 앱 위에 표시</b>: 화면 위 캐릭터 버튼을 보여 주는 데 씁니다.</li><li><b>생체 인증(지문 등)과 화면 잠금</b>: 앱과 민감한 기록을 열 때 휴대폰의 잠금 기능을 씁니다. 지문 정보는 앱이 받지 않습니다.</li></ul></section><section><h2>3. 인터넷을 쓰는 경우</h2><ul><li><b>AI 모델 받기</b>: 처음 한 번 Hugging Face(huggingface.co, 미국)에서 AI 모델 파일(약 2.6GB)을 받습니다. 이때 이용자의 기록이나 개인정보는 보내지 않으며, 파일을 받을 때 일반적으로 전달되는 접속 정보(IP 주소 등)만 Hugging Face에 전달됩니다. 다 받으면 앱이 스스로 인터넷 사용을 잠급니다.</li><li><b>서버 음성 인식(선택, 기본 꺼짐)</b>: 이용자가 설정에서 직접 켠 경우에만 말소리가 휴대폰의 음성 인식 서비스(예: Google)로 보내져 글자로 바뀝니다. 이 처리에는 해당 서비스 제공자의 개인정보 처리방침이 적용되며, 개발자는 그 내용을 받지 않습니다.</li><li><b>정식판 구매</b>: 구매와 구매 확인은 휴대폰의 Google Play 스토어 앱이 처리합니다. 앱은 Google Play에서 구매 여부만 받아 정식판 사용 여부를 확인합니다.</li></ul></section><section><h2>4. 보관과 파기</h2><p>모든 기록은 이용자의 휴대폰에만 있으며, 휴대폰 자동 백업(구글 백업)과 휴대폰 옮기기에서도 빠집니다. 이용자는 기록을 하나씩 지우거나 '앱 정보 › 내 데이터 모두 지우기'로 한 번에 지울 수 있고, 앱을 삭제하면 모든 데이터가 함께 지워집니다. 지운 데이터는 복구할 수 없습니다.</p></section><section><h2>5. 백업 파일</h2><p>이용자가 백업을 만들면, 이용자가 정한 암호로 잠긴 파일(.gmcbak, AES-256 암호화)이 이용자가 고른 곳에 저장됩니다. 이 파일을 클라우드 등 다른 곳에 올리는 경우 그 서비스의 정책이 적용됩니다. 개발자는 암호를 알 수 없어 잊은 암호를 찾아 드릴 수 없습니다.</p></section><section><h2>6. 제3자 제공과 처리 위탁</h2><p>개발자는 이용자의 개인정보를 제3자에게 제공하거나 처리를 맡기지 않습니다. 정식판 결제는 Google Play가 자체 정책에 따라 처리하며, 결제 수단 정보는 개발자에게 전달되지 않습니다. 개발자가 볼 수 있는 주문 정보는 환불 등 주문 처리와 법령상 의무 이행에만 씁니다.</p></section><section><h2>7. 이용자의 권리</h2><p>이용자는 언제든지 앱 안에서 자신의 기록을 보고, 고치고, 지울 수 있습니다. 데이터가 개발자에게 없으므로 개발자에게 따로 요청하지 않아도 됩니다. 주문 정보에 관한 요청은 아래 문의처로 보내 주세요.</p></section><section><h2>8. 아동의 개인정보</h2><p>앱은 만 14세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 수집하지 않습니다.</p></section><section><h2>9. 처리방침의 변경</h2><p>이 처리방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p></section><section><h2>10. 문의</h2><p>개인정보 보호 책임자: GBUD<br>문의: <a href="mailto:onzday.help@gmail.com">onzday.help@gmail.com</a></p></section>
+<footer><a href="../terms/">서비스 이용약관</a> · © 2026 GBUD</footer>
+</main>
+</body>
+</html>
